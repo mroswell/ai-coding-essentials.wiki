@@ -1,4 +1,4 @@
-# Understanding Boolean Values Across Software Platforms
+# Boolean Babel: Understanding True/False Values Across Programming Languages and Software
 
 ## What is a Boolean Value?
 
@@ -77,6 +77,4 @@ Excel doesn't have explicit boolean data types but uses:
 =IF(ISBLANK(A1), "Empty", "Has value")  # Uses boolean result of ISBLANK()
 ```
 
-## Better Title Suggestion
 
-"Boolean Babel: Understanding True/False Values Across Programming Languages and Software"
