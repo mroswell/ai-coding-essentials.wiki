@@ -1,4 +1,3 @@
-```
 ## Table 1: Platforms where Enter and Shift-Enter behave differently
 
 | Platform | Enter | Shift-Enter |
@@ -33,5 +32,3 @@
 | Gmail compose | New line | New line |
 | Twitter/X | New line | New line |
 | VS Code / Codespaces | New line | New line |
-
-```
