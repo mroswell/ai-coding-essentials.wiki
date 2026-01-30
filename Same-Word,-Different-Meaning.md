@@ -1,5 +1,3 @@
-Here’s the complete, updated list with the extra indentation you liked:
-
 1. Context  
    - In LLMs: **Context** often means the “context window” – how much recent text the model can pay attention to at once.  
    - In everyday programming: Context might mean the surrounding code, state, or environment (for example, a “request context” in a web app).
