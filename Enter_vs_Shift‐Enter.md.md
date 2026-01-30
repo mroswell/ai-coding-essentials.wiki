@@ -8,6 +8,7 @@
 | Google Colab | New line in cell | Runs cell, moves to next |
 | Google Docs | New paragraph | Line break (same paragraph) |
 | Microsoft Word | New paragraph | Line break (same paragraph) |
+| Apple Messages | Sends message | New line |
 | ChatGPT | Sends message | New line |
 | Claude.ai | Sends message | New line |
 | Discord | Sends message | New line |
