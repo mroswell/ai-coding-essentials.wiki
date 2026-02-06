@@ -31,5 +31,3 @@
 | VS Code / Codespaces | New line | New line |
 
 *Note: These platforms require a button click or Ctrl/Cmd+Enter to submit.*
-
-- [ ]
