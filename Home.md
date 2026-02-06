@@ -5,4 +5,4 @@ Welcome to the ai-coding-essentials wiki!
  - [[Lint|Lint]]
  - [[Same Word, Different Meaning]]
 
-- [ ] testing checkbox
+-[ ] testing checkbox
