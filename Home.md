@@ -7,4 +7,4 @@ Welcome to the ai-coding-essentials wiki!
  - [[Wiki vs README Markdown |wiki-vs-readme-markdown.md]]
 
 ### External links
-- https://claude.ai/share/cdf83dca-dd3f-452b-bfdf-e12049f3203b 
+- Vibe Coding - https://claude.ai/share/cdf83dca-dd3f-452b-bfdf-e12049f3203b 
