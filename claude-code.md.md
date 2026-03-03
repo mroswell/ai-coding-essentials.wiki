@@ -5,3 +5,4 @@
 1. Screenshot paste shortcut is Ctrl-V (not Cmd-V)
 1. Interrupt Claude by pressing Escape key
 1. Press Escape key twice to go back in conversation history.
+1. /Compact to summarize conversation history
