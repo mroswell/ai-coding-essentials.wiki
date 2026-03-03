@@ -33,4 +33,7 @@
 | `/install-github-app` | Sets up Claude GitHub Actions |
 | `/cost` | Displays usage statistics for the subscription |
 
-
+```
+claude mcp add playwright npx @playwright/mcp@latest
+claude mcp list
+```
