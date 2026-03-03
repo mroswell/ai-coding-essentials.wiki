@@ -1,6 +1,7 @@
 Welcome to the ai-coding-essentials wiki!
 
  - [[Boolean Values|Boolean Values]]
+ - [Claude Code|claude-code.md]]
  - [[Enter vs Shift-Enter| enter-vs-shift-enter.md]]
  - [[Lint|Lint]]
  - [[Same Word, Different Meaning]]
