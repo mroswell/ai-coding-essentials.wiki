@@ -7,6 +7,7 @@
 1. Press Escape key twice to go back in conversation history.
 1. /compact to summarize conversation history
 1. /clear
+1. **Name change:** What was called the "Claude Code SDK" was renamed to the Claude Agent SDK in late 2025. The old package (claude-code-sdk) is now deprecated. The current packages are @anthropic-ai/claude-agent-sdk (TypeScript) and claude-agent-sdk (Python).
 
 
 
