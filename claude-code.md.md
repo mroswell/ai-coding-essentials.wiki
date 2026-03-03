@@ -16,5 +16,5 @@
 2. Search for `terminal.integrated.gpuAcceleration`
 3. Change the value to `off`
 4. In the terminal, type `exit` and press Enter to close Claude Code and the current terminal session
-5. Open a new terminal tab with `` Ctrl+` `` or from the menu: **Terminal → New Terminal**
+5. Open a new terminal tab with `` Ctrl++Shift+` `` or from the menu: **Terminal → New Terminal**
 6. In the new terminal, type `claude` to restart Claude Code
