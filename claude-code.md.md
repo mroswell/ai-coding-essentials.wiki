@@ -18,3 +18,19 @@
 4. In the terminal, type `exit` and press Enter to close Claude Code and the current terminal session
 5. Open a new terminal tab with `` Ctrl+Shift+` `` or from the menu: **Terminal → New Terminal**
 6. In the new terminal, type `claude` to restart Claude Code
+
+## Key Built-in Slash Commands
+
+| Command | Description |
+|--------|-------------|
+| `/help` | Displays a list of all available commands and their functions |
+| `/login` / `/logout` | Initiates or ends the Anthropic account session |
+| `/clear` | Erases the current conversation history to start fresh |
+| `/compact` | Condenses conversation history, useful for long sessions and managing context windows |
+| `/model` | Allows selecting or switching the AI model being used |
+| `/init` | Generates a CLAUDE.md guide for project setup |
+| `/add-dir` | Enables adding working directories to the current session (temporary or persistent) |
+| `/install-github-app` | Sets up Claude GitHub Actions |
+| `/cost` | Displays usage statistics for the subscription |
+
+
