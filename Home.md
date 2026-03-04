@@ -4,6 +4,7 @@ Welcome to the ai-coding-essentials wiki!
  - [[Claude Code|claude-code.md]]
  - [[Enter vs Shift-Enter| enter-vs-shift-enter.md]]
  - [[Lint|Lint]]
+ - [[MCP|MCP.md]]
  - [[Same Word, Different Meaning]]
  - [[Wiki vs README Markdown |wiki-vs-readme-markdown.md]]
 
