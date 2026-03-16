@@ -38,7 +38,7 @@
 ## Common Built-in Slash Commands
 
 
-```markdown
+
 | Command | Category | What It Does |
 |---|---|---|
 | `/compact [instructions]` | Context & Session | Compresses conversation history (~70% token reduction); add optional focus like `/compact focus on API modifications` |
@@ -63,10 +63,10 @@
 | `/ide` | Newer / Specialized | Manages IDE integrations (VS Code, JetBrains, etc.) |
 | `/help` | Navigation | Lists all available commands including custom ones |
 | `/login` / `/logout` | Navigation | Switch Anthropic accounts or sign out |
-```
+
 
 All Built-In Slash commands
-```markdown
+
 | Command | Category | What It Does |
 |---|---|---|
 | `/claude-developer-platform` | API & Development | Build apps with the Claude API or Anthropic SDK |
@@ -133,7 +133,7 @@ All Built-In Slash commands
 | `/release-notes` | Support & Community | View release notes |
 | `/stickers` | Support & Community | Order Claude Code stickers |
 | `/takebreak` | Support & Community | Take a break (user command) |
-```
+
 
 ```
 claude mcp add playwright npx @playwright/mcp@latest
